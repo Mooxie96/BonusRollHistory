@@ -1,0 +1,36 @@
+## Interface: 50503
+## Title: Bonus Roll History
+## Notes: Tracks your bonus roll outcomes across bosses and characters.
+## Version: 0.8.5
+## OptionalDeps: CharTracker
+## SavedVariables: BonusRollHistoryDB, BonusRollHistoryDB_Settings, BonusRollHistoryDB_Classes, BonusRollHistoryDB_Announce, BonusRollHistoryDB_FailBoard, BonusRollHistory_VersionCheck, BonusRollHistory_FailCounter
+
+BRH_SV_Guard.lua
+BonusRollHistory.lua
+BonusRollHistory_DiscordLink.lua
+BonusRollHistory_WhatsNew.lua
+BonusRollHistoryUI.lua
+BonusRollHistory_Minimap.lua
+
+# Language system (must load before ChatAnnounce)
+languages/locale.lua
+languages/enUS.lua
+languages/deDE.lua
+languages/frFR.lua
+languages/ruRU.lua
+languages/zhTW.lua
+languages/zhCN.lua
+
+BonusRollHistory_Options.lua
+BonusRollHistory_ChatAnnounce.lua
+BonusRollHistory_ClassColors.lua
+BonusRollHistory_FailLeaderboard.lua
+BonusRollHistory_FailLeaderboard_Comms.lua
+BonusRollHistory_SyncHub.lua
+BonusRollHistory_VersionCheck.lua
+BonusRollHistory_Tiers.lua
+BonusRollHistory_FailCounter.lua
+BonusRollHistory_BiS.lua
+
+_emotes.lua
+BonusRollHistory_Peepos.lua
